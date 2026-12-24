@@ -1,0 +1,13 @@
+{
+  "name": "agy-spells",
+  "version": "1.0.0",
+  "description": "Antigravity 常用咒语抽屉：前缀触发、即时上屏、MCP 双向同步",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:server": "node tests/server.test.mjs",
+    "test:browser": "node tests/browser/run-all.mjs",
+    "check": "node --check mcp-server.mjs && node --check sidecars/spells-drawer/server.mjs && node --check sidecars/spells-drawer/main.mjs && node --check sidecars/spells-drawer/bootstrap.mjs"
+  }
+}

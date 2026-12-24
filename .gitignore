@@ -1,0 +1,9 @@
+# Runtime / secrets
+sidecars/spells-drawer/port.json
+*.tmp-*
+*.log
+
+# Dependencies & OS files
+node_modules/
+.DS_Store
+Thumbs.db

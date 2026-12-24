@@ -1,0 +1,7 @@
+{
+  "command": "node",
+  "args": ["bootstrap.mjs"],
+  "restart_policy": "always",
+  "display_name": "Agy 常用咒语抽屉",
+  "description": "注入咒语抽屉到 Antigravity 侧边栏与聊天输入框"
+}
